@@ -1,0 +1,233 @@
+{
+  "schema": 1,
+  "constants": {
+    "retry.attempts": {
+      "value": 6,
+      "applies_to": [
+        "rn",
+        "web",
+        "ios",
+        "android",
+        "flutter"
+      ]
+    },
+    "retry_after.cap_seconds": {
+      "value": 3600,
+      "applies_to": [
+        "rn",
+        "ios",
+        "android",
+        "flutter"
+      ]
+    },
+    "retry_after.cap_seconds_web": {
+      "value": 60,
+      "applies_to": [
+        "web"
+      ],
+      "note": "page lifetime (I5)"
+    },
+    "retry_after.jitter_ratio": {
+      "value": 0.25,
+      "applies_to": [
+        "rn",
+        "ios",
+        "android",
+        "flutter"
+      ]
+    },
+    "queue.max_events": {
+      "value": 500,
+      "applies_to": [
+        "rn",
+        "ios",
+        "android",
+        "flutter"
+      ],
+      "exceptions": {
+        "rn": {
+          "value": 200,
+          "gap": "C16"
+        }
+      }
+    },
+    "queue.retention_hours": {
+      "value": 72,
+      "applies_to": [
+        "ios",
+        "android",
+        "flutter"
+      ]
+    },
+    "batch.max_events": {
+      "value": 20,
+      "applies_to": [
+        "rn",
+        "ios",
+        "android",
+        "flutter"
+      ]
+    },
+    "batch.window_seconds": {
+      "value": 30,
+      "applies_to": [
+        "rn",
+        "ios",
+        "android",
+        "flutter"
+      ]
+    },
+    "metadata.max_bytes": {
+      "value": 4096,
+      "applies_to": [
+        "rn",
+        "web",
+        "ios",
+        "android",
+        "flutter"
+      ]
+    },
+    "taps.pending_max": {
+      "value": 5,
+      "applies_to": [
+        "rn",
+        "ios",
+        "android",
+        "flutter"
+      ],
+      "exceptions": {
+        "rn": {
+          "value": 1,
+          "gap": "C5"
+        }
+      }
+    },
+    "consent.buffer_events": {
+      "value": 100,
+      "applies_to": [
+        "rn",
+        "ios",
+        "android",
+        "flutter"
+      ]
+    },
+    "action_id.max_length": {
+      "value": 64,
+      "applies_to": [
+        "rn",
+        "web",
+        "ios",
+        "android",
+        "flutter"
+      ]
+    },
+    "gesture_events": {
+      "value": {
+        "body": "opened",
+        "button": "clicked",
+        "dismiss": "dismissed"
+      },
+      "applies_to": [
+        "rn",
+        "web",
+        "ios",
+        "android",
+        "flutter"
+      ],
+      "exceptions": {
+        "web": {
+          "value": {
+            "body": "opened",
+            "button": "clicked",
+            "dismiss": null
+          },
+          "gap": "B10"
+        }
+      }
+    },
+    "silent_push.queue_max": {
+      "value": 10,
+      "applies_to": [
+        "rn",
+        "ios",
+        "android",
+        "flutter"
+      ],
+      "note": "silent pushes kept in memory until the first listener registers (never written to disk)"
+    },
+    "silent_push.queue_ttl_ms": {
+      "value": 60000,
+      "applies_to": [
+        "rn",
+        "ios",
+        "android",
+        "flutter"
+      ],
+      "note": "how long a queued silent push waits for the first listener"
+    },
+    "inapp.queue_max": {
+      "value": 5,
+      "applies_to": [],
+      "note": "shared core engine (sdk-core), read by its tests: messages waiting to be shown on one device"
+    },
+    "inapp.min_interval_seconds": {
+      "value": 30,
+      "applies_to": [],
+      "note": "shared core engine (sdk-core), read by its tests: default minimum interval between two in-app messages"
+    },
+    "inapp.stale_trigger_seconds": {
+      "value": 120,
+      "applies_to": [],
+      "note": "shared core engine (sdk-core), read by its tests: a waiting message whose trigger is older than this is dropped"
+    },
+    "inapp.render_timeout_seconds": {
+      "value": 2,
+      "applies_to": [],
+      "note": "shared core engine (sdk-core), read by its tests: a message that is not ready in this time is removed without an impression"
+    },
+    "inapp.prefetch_concurrency": {
+      "value": 3,
+      "applies_to": [],
+      "note": "shared core engine (sdk-core), read by its tests: simultaneous resource downloads"
+    },
+    "inapp.prefetch_budget_bytes": {
+      "value": 3145728,
+      "applies_to": [],
+      "note": "shared core engine (sdk-core), read by its tests: bytes downloaded per sync"
+    },
+    "inapp.event_batch_max": {
+      "value": 100,
+      "applies_to": [],
+      "note": "shared core engine (sdk-core), read by its tests: events per request"
+    },
+    "capabilities.keys": {
+      "value": [
+        "initialized",
+        "provider",
+        "autoTrack",
+        "requireConsent",
+        "consentGiven",
+        "logLevel",
+        "pinningActive",
+        "signingEnabled",
+        "sdkVersion"
+      ],
+      "applies_to": [
+        "flutter"
+      ],
+      "note": "keys every SDK capabilities() report carries (iOS and Android assert it); the report may add integration-specific keys"
+    },
+    "attestation.providers": {
+      "value": [
+        "apple-appattest",
+        "firebase-app-check",
+        "play-integrity",
+        "play-integrity-standard"
+      ],
+      "applies_to": [
+        "flutter"
+      ],
+      "note": "the provider names the server accepts on the attestation verify route (any other name answers unknown_provider); every attesting SDK sends one of them"
+    }
+  }
+}

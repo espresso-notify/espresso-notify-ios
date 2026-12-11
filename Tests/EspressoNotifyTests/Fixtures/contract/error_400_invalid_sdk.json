@@ -1,0 +1,7 @@
+{
+  "body": {
+    "code": "invalid_sdk",
+    "error": "sdk is not valid."
+  },
+  "status": 400
+}

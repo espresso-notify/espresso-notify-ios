@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "rows": [
+    { "key": "", "outcome": "refuse" },
+    { "key": "sk_live_FAKE_fixture_not_a_real_key", "outcome": "refuse" },
+    { "key": "sk_test_FAKE_fixture_not_a_real_key", "outcome": "refuse" },
+    { "key": "sk_stg_0123456789abcdef0123456789abcdef", "outcome": "refuse" },
+    { "key": "sk_dev_0123456789abcdef0123456789abcdef", "outcome": "refuse" },
+    { "key": "sk_0123456789abcdef0123456789abcdef", "outcome": "refuse" },
+    { "key": "pk_live_0123456789abcdef0123456789abcdef", "outcome": "accept" },
+    { "key": "pk_live_secret0123456789abcdef01234567", "outcome": "accept" },
+    { "key": "secret_0123456789abcdef0123456789abcdef", "outcome": "warn" },
+    { "key": "my_secret_0123456789abcdef0123456789abcdef", "outcome": "warn" },
+    { "key": "0123456789abcdef0123456789abcdef", "outcome": "warn" }
+  ]
+}

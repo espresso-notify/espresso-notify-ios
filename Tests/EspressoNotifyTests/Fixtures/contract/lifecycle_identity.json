@@ -1,0 +1,8 @@
+{
+  "event_id": "0a1b2c3d-0000-4000-8000-0000000000a1",
+  "external_id": "user-1001",
+  "from": "",
+  "kind": "identity",
+  "push_token": "dQw4w9WgXcQ:APA91bContractExampleDeviceTokenForTheNativeAndroidSdk0123456789abcdefghijklmnopqrstuvwxyz_-0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+  "to": "user-1001"
+}

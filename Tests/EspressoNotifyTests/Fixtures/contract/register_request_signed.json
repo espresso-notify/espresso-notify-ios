@@ -1,0 +1,36 @@
+{
+  "body": {
+    "app_version": "1.4.0",
+    "carrier": "Example Mobile",
+    "device_brand": "Samsung",
+    "device_id": "3b8e1a52-6c4d-4f7a-b0e9-8d215f6c9a47",
+    "device_model": "Galaxy S23",
+    "language": "pt-BR",
+    "metadata": {
+      "plan": "pro"
+    },
+    "os_version": "14",
+    "platform": "android",
+    "provider": "fcm",
+    "pushToken": "dQw4w9WgXcQ:APA91bContractExampleDeviceTokenForTheNativeAndroidSdk0123456789abcdefghijklmnopqrstuvwxyz_-0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+    "sdk": "android-native",
+    "signing_key_type": "ecdsa_p256",
+    "signing_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEaRhQxSakjGnzbfCsY4vcbQzTur6eTDMvGjiuGMfr5ORMRjLPkkc2HnDAPZbkfkXuQ3dIEdsuBD6lB42fIUzBKQ==",
+    "timezone": "America/Sao_Paulo",
+    "user": {
+      "external_id": "user-1001",
+      "name": "Ana Example"
+    }
+  },
+  "canonical": "POST\n/v1/devices/register\n\n51f9ea9084e66c2d58ab6662a47fcf3c2f05a4833ad190e4ba880933d5eddc28\n1700000000\n5d0c7a9e-2f41-4b8a-9c36-1e7b4a0d8f25\n3b8e1a52-6c4d-4f7a-b0e9-8d215f6c9a47",
+  "headers": {
+    "X-KM-Device-Id": "3b8e1a52-6c4d-4f7a-b0e9-8d215f6c9a47",
+    "X-KM-Nonce": "5d0c7a9e-2f41-4b8a-9c36-1e7b4a0d8f25",
+    "X-KM-Sig-Alg": "ES256",
+    "X-KM-Signature": "59aPzDnGUXABLTyyxIH61RgISrPb9HupWesQVyU+WKCCSPOzbFHRK35Lff7WVjkDHovTBEre5NyTbFEkauxfKw==",
+    "X-KM-Timestamp": "1700000000"
+  },
+  "method": "POST",
+  "path": "/v1/devices/register",
+  "raw_body": "{\"app_version\":\"1.4.0\",\"carrier\":\"Example Mobile\",\"device_brand\":\"Samsung\",\"device_id\":\"3b8e1a52-6c4d-4f7a-b0e9-8d215f6c9a47\",\"device_model\":\"Galaxy S23\",\"language\":\"pt-BR\",\"metadata\":{\"plan\":\"pro\"},\"os_version\":\"14\",\"platform\":\"android\",\"provider\":\"fcm\",\"pushToken\":\"dQw4w9WgXcQ:APA91bContractExampleDeviceTokenForTheNativeAndroidSdk0123456789abcdefghijklmnopqrstuvwxyz_-0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ\",\"sdk\":\"android-native\",\"signing_key_type\":\"ecdsa_p256\",\"signing_public_key\":\"MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEaRhQxSakjGnzbfCsY4vcbQzTur6eTDMvGjiuGMfr5ORMRjLPkkc2HnDAPZbkfkXuQ3dIEdsuBD6lB42fIUzBKQ==\",\"timezone\":\"America/Sao_Paulo\",\"user\":{\"external_id\":\"user-1001\",\"name\":\"Ana Example\"}}"
+}

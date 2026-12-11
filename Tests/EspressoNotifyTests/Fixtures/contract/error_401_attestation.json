@@ -1,0 +1,7 @@
+{
+  "body": {
+    "code": "attestation_required",
+    "error": "Device attestation is required for this request"
+  },
+  "status": 401
+}

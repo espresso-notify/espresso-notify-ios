@@ -1,0 +1,11 @@
+// The source of the Notification Service Extension target. The base class shows the image of
+// the push, keeps its thread, and reports "received" (queued in the App Group if the network is
+// down; the app sends it the next time it starts). It always delivers the notification.
+//
+// Link the EspressoNotifyServiceExtension product to the extension target.
+
+import EspressoNotifyServiceExtension
+
+final class NotificationService: EspressoNotificationServiceBase {
+    // Optional: override didReceive to change the content, and call super.didReceive first.
+}

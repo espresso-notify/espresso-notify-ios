@@ -1,0 +1,7 @@
+{
+  "body": {
+    "code": "device_mismatch",
+    "error": "This request does not belong to the device of the token."
+  },
+  "status": 403
+}

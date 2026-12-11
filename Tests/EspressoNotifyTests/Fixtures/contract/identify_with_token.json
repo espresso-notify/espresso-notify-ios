@@ -1,0 +1,9 @@
+{
+  "identity_token": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImlrXzAxMjM0NTY3ODlhYmNkZWYiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJ1c2VyLTEwMDEifQ.example-signature-not-verified",
+  "pushToken": "dQw4w9WgXcQ:APA91bContractExampleDeviceTokenForTheNativeAndroidSdk0123456789abcdefghijklmnopqrstuvwxyz_-0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+  "user": {
+    "external_id": "user-1001",
+    "metadata": null,
+    "name": "Ana Example"
+  }
+}

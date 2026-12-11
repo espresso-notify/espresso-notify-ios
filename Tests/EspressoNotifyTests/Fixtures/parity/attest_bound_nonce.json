@@ -1,0 +1,18 @@
+{
+  "definition": "client data of an App Attest proof: the UTF-8 bytes of challenge, a line feed (0x0A), device_id, a line feed, kid; kid is the lowercase hex SHA-256 of the SPKI DER bytes of the ecdsa_p256 signing key (the base64 public key below), empty for an hmac key; client_data_hash is the base64 of the SHA-256 of those bytes",
+  "challenge": "q1w2e3r4t5y6u7i8o9p0q1w2e3r4t5y6u7i8o9p0abc",
+  "device_id": "9f1c2e7a-5b1d-4f0e-9a52-3c1d7e8a6b10",
+  "signing_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEzpxwbJv5ZLMl8ruqjsYvK1fVJr90cMxZfJuYkBWTG6WNC3cuIiFUb/X17xWTi2eRH2NPxBsHQiA1gPwbGrIJhQ==",
+  "cases": [
+    {
+      "name": "ecdsa_p256",
+      "kid": "db44c5c1b75179755a0e5c2b14aebb9d847da443c0bb3e985f96c3d30805b89f",
+      "client_data_hash": "6UHK1I57n5q2WnPU+nL/n2Aha28ufUUsV/UTxfU45Rs="
+    },
+    {
+      "name": "hmac",
+      "kid": "",
+      "client_data_hash": "f2pe8Ae+RTdpgSRIzw0VPd4Gb5iqfaFoo3Dwt4kRUHI="
+    }
+  ]
+}

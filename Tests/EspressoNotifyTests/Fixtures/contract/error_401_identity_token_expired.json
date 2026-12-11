@@ -1,0 +1,7 @@
+{
+  "body": {
+    "code": "identity_token_expired",
+    "error": "The identity token has expired."
+  },
+  "status": 401
+}

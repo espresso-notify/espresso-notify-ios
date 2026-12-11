@@ -1,0 +1,15 @@
+{
+  "message": {
+    "android": {
+      "collapse_key": "offer-spring",
+      "priority": "HIGH",
+      "ttl": "3600s"
+    },
+    "data": {
+      "notificationId": "8123",
+      "screen": "offers",
+      "url": "myapp://offers/spring"
+    },
+    "token": "device-token"
+  }
+}

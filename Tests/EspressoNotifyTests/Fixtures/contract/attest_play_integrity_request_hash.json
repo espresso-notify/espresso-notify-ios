@@ -1,0 +1,6 @@
+{
+  "challenge": "q1w2e3r4t5y6u7i8o9p0q1w2e3r4t5y6u7i8o9p0abc",
+  "definition": "lowercase hex of SHA-256 over the UTF-8 bytes of: challenge, a line feed (0x0A), device_id",
+  "device_id": "9f1c2e7a-5b1d-4f0e-9a52-3c1d7e8a6b10",
+  "request_hash": "8285c95a2bf0e5dca15828c9879c08072e1b7d06b45dbfe9a78865101a604bfe"
+}

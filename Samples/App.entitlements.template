@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Template: the app's entitlements. Example values; use your own. -->
+<plist version="1.0">
+<dict>
+  <!-- Push notifications. "development" from Xcode, "production" is set by the distribution profile. -->
+  <key>aps-environment</key>
+  <string>development</string>
+
+  <!-- Shared with the Notification Service Extension: the extension reports "received", reads the
+       push token and the signing key from here. Pass the same id as EspressoConfig.appGroupId. -->
+  <key>com.apple.security.application-groups</key>
+  <array>
+    <string>group.com.example.espressosample</string>
+  </array>
+
+  <!-- Only for EspressoNotify.attest() (device attestation, ENTERPRISE plan). "development" while
+       you build from Xcode; the distribution profile sets "production". -->
+  <key>com.apple.developer.devicecheck.appattest-environment</key>
+  <string>development</string>
+</dict>
+</plist>

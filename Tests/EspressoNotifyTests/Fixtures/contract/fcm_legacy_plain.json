@@ -1,0 +1,12 @@
+{
+  "message": {
+    "data": {
+      "notificationId": "8123"
+    },
+    "notification": {
+      "body": "There",
+      "title": "Hi"
+    },
+    "token": "device-token"
+  }
+}

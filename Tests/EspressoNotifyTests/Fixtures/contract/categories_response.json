@@ -1,0 +1,42 @@
+{
+  "body": [
+    {
+      "actions": [
+        {
+          "buttonTitle": "View offer",
+          "identifier": "view",
+          "isDestructive": false,
+          "opensAppToForeground": true
+        },
+        {
+          "buttonTitle": "Not now",
+          "identifier": "dismiss",
+          "isDestructive": true,
+          "opensAppToForeground": false
+        },
+        {
+          "buttonTitle": "Reply",
+          "identifier": "reply",
+          "input": true,
+          "inputButtonTitle": "Send",
+          "inputPlaceholder": "Write a reply",
+          "isDestructive": false,
+          "opensAppToForeground": false
+        }
+      ],
+      "identifier": "offer_actions"
+    },
+    {
+      "actions": [
+        {
+          "buttonTitle": "Track order",
+          "identifier": "track",
+          "isDestructive": false,
+          "opensAppToForeground": true
+        }
+      ],
+      "identifier": "order_update"
+    }
+  ],
+  "status": 200
+}

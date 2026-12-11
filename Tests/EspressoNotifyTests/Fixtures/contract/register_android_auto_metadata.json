@@ -1,0 +1,17 @@
+{
+  "app_version": "1.4.0",
+  "device_id": "7d2f6a40-3c5b-4e8d-9a71-0b4c8e2f1d95",
+  "language": "pt-BR",
+  "metadata": {
+    "app_version": "1.4.0",
+    "locale": "pt-BR",
+    "os_version": "14",
+    "plan": "pro",
+    "timezone": "America/Sao_Paulo"
+  },
+  "os_version": "14",
+  "platform": "android",
+  "provider": "fcm",
+  "pushToken": "dQw4w9WgXcQ:APA91bContractExampleDeviceTokenForTheNativeAndroidSdk0123456789abcdefghijklmnopqrstuvwxyz_-0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+  "timezone": "America/Sao_Paulo"
+}

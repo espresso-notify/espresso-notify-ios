@@ -1,0 +1,7 @@
+{
+  "body": {
+    "code": "identity_verification_failed",
+    "error": "The identity token could not be verified."
+  },
+  "status": 403
+}

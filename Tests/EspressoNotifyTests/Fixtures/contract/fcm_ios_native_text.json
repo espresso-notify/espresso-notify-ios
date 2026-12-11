@@ -1,0 +1,19 @@
+{
+  "message": {
+    "apns": {
+      "payload": {
+        "aps": {
+          "mutable-content": 1
+        }
+      }
+    },
+    "data": {
+      "notificationId": "8123"
+    },
+    "notification": {
+      "body": "There",
+      "title": "Hi"
+    },
+    "token": "device-token"
+  }
+}

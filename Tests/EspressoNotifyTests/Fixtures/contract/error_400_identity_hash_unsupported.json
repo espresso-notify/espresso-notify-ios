@@ -1,0 +1,7 @@
+{
+  "body": {
+    "code": "identity_hash_unsupported",
+    "error": "identity_hash is no longer accepted, send identity_token."
+  },
+  "status": 400
+}

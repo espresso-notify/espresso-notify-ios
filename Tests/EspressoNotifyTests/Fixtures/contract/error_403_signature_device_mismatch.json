@@ -1,0 +1,7 @@
+{
+  "body": {
+    "code": "signature_device_mismatch",
+    "error": "The signature does not belong to this device."
+  },
+  "status": 403
+}

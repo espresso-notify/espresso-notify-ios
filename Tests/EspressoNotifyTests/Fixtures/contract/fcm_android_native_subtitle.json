@@ -1,0 +1,25 @@
+{
+  "message": {
+    "android": {
+      "collapse_key": "offer-spring",
+      "priority": "HIGH",
+      "ttl": "3600s"
+    },
+    "data": {
+      "badge": "3",
+      "body": "Two hours left",
+      "category": "offer_actions",
+      "channel_id": "promos",
+      "collapse_key": "offer-spring",
+      "image": "https://cdn.example.test/offers/spring.png",
+      "notificationId": "8123",
+      "screen": "offers",
+      "sound": "default",
+      "subtitle": "Ends tonight",
+      "thread_id": "offers-thread",
+      "title": "Flash sale",
+      "url": "myapp://offers/spring"
+    },
+    "token": "device-token"
+  }
+}

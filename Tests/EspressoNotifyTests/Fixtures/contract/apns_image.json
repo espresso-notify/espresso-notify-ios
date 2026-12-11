@@ -1,0 +1,17 @@
+{
+  "aps": {
+    "alert": {
+      "body": "Two hours left",
+      "title": "Flash sale"
+    },
+    "badge": 3,
+    "category": "offer_actions",
+    "mutable-content": 1,
+    "sound": "default",
+    "thread-id": "offers-thread"
+  },
+  "image": "https://cdn.example.test/offers/spring.png",
+  "notificationId": "8123",
+  "screen": "offers",
+  "url": "myapp://offers/spring"
+}

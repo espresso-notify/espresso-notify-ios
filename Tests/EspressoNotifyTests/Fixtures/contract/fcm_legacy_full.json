@@ -1,0 +1,44 @@
+{
+  "message": {
+    "android": {
+      "collapse_key": "offer-spring",
+      "notification": {
+        "channel_id": "promos",
+        "image": "https://cdn.example.test/offers/spring.png",
+        "notification_count": 3,
+        "sound": "default"
+      },
+      "priority": "HIGH",
+      "ttl": "3600s"
+    },
+    "apns": {
+      "fcm_options": {
+        "image": "https://cdn.example.test/offers/spring.png"
+      },
+      "headers": {
+        "apns-collapse-id": "offer-spring",
+        "apns-expiration": "1700003600",
+        "apns-priority": "10"
+      },
+      "payload": {
+        "aps": {
+          "badge": 3,
+          "category": "offer_actions",
+          "mutable-content": 1,
+          "sound": "default",
+          "thread-id": "offers-thread"
+        }
+      }
+    },
+    "data": {
+      "notificationId": "8123",
+      "screen": "offers",
+      "url": "myapp://offers/spring"
+    },
+    "notification": {
+      "body": "Two hours left",
+      "title": "Flash sale"
+    },
+    "token": "device-token"
+  }
+}

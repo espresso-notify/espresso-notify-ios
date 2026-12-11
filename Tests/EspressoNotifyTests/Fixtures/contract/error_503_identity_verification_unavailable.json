@@ -1,0 +1,7 @@
+{
+  "body": {
+    "code": "identity_verification_unavailable",
+    "error": "Identity verification is unavailable, try again."
+  },
+  "status": 503
+}

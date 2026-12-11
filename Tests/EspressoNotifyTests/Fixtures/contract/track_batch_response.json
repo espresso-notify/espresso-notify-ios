@@ -1,0 +1,30 @@
+{
+  "body": {
+    "recorded": 4,
+    "rejected": 1,
+    "results": [
+      {
+        "index": 0,
+        "status": "recorded"
+      },
+      {
+        "index": 1,
+        "status": "recorded"
+      },
+      {
+        "index": 2,
+        "status": "recorded"
+      },
+      {
+        "index": 3,
+        "status": "recorded"
+      },
+      {
+        "code": "invalid_event",
+        "index": 4,
+        "status": "rejected"
+      }
+    ]
+  },
+  "status": 200
+}

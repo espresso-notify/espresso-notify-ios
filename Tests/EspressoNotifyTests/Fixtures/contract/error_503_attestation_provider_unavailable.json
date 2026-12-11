@@ -1,0 +1,7 @@
+{
+  "body": {
+    "code": "attestation_provider_unavailable",
+    "error": "The attestation provider is unavailable, try again."
+  },
+  "status": 503
+}

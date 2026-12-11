@@ -1,0 +1,23 @@
+{
+  "app_version": "1.4.0",
+  "carrier": "Example Mobile",
+  "device_brand": "Samsung",
+  "device_id": "9f1c2e7a-5b1d-4f0e-9a52-3c1d7e8a6b10",
+  "device_model": "Galaxy S23",
+  "language": "pt-BR",
+  "metadata": {
+    "plan": "pro"
+  },
+  "os_version": "14",
+  "platform": "android",
+  "provider": "fcm",
+  "pushToken": "dQw4w9WgXcQ:APA91bContractExampleDeviceTokenForTheNativeAndroidSdk0123456789abcdefghijklmnopqrstuvwxyz_-0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+  "sdk": "android-native",
+  "signing_key_type": "ecdsa_p256",
+  "signing_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEj0TWur45SXHH3YwNc7N4QLQvtYY95iUyupM5ZwjXD//x4HOdQpFIcBOVNvZgmVE+Ly2/wEcbe+WrCnJgnjZ1IQ==",
+  "timezone": "America/Sao_Paulo",
+  "user": {
+    "external_id": "user-1001",
+    "name": "Ana Example"
+  }
+}

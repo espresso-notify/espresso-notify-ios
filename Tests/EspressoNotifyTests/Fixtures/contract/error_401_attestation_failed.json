@@ -1,0 +1,7 @@
+{
+  "body": {
+    "code": "attestation_failed",
+    "error": "The device attestation was not accepted."
+  },
+  "status": 401
+}
